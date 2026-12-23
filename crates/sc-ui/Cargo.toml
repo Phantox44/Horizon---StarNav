@@ -1,0 +1,8 @@
+[package]
+name = "sc-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+sc-core = { path = "../sc-core" }

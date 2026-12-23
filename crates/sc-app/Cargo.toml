@@ -1,0 +1,11 @@
+[package]
+name = "sc-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+sc-core = { path = "../sc-core" }
+sc-telemetry = { path = "../sc-telemetry" }
+sc-ui = { path = "../sc-ui" }
+sc-platform = { path = "../sc-platform" }
